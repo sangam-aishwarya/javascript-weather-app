@@ -17,6 +17,10 @@ The weather app includes:
 - Show weather icons
 - Handle API errors gracefully
 
+## Preview
+
+![Markdown Converter Screenshot](screenshots/weather-app-output.png)
+
 ## Technologies Used
 
 - HTML5
